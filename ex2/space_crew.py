@@ -39,7 +39,8 @@ class SpaceMission(BaseModel):
             raise ValueError("Mission ID must start with 'M'")
 
         # Au moins un captain ou commander
-        if not any(member.rank in [Rank.captain, Rank.commander] for member in self.crew):
+        if not any(member.rank in [Rank.captain, Rank.commander]
+           for member in self.crew):
             raise ValueError("Mission must have a Captain or Commander")
 
         # Missions longues → 50% expérimentés

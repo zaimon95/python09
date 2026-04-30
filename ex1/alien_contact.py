@@ -33,8 +33,10 @@ class AlienContact(BaseModel):
             raise ValueError("Physical contact must be verified")
 
         # Telepathic → ≥ 3 témoins
-        if self.contact_type == ContactType.telepathic and self.witness_count < 3:
-            raise ValueError("Telepathic contact requires at least 3 witnesses")
+        if (self.contact_type == ContactType.telepathic
+                and self.witness_count < 3):
+            raise ValueError("Telepathic contact requires "
+                             "at least 3 witnesses")
 
         # Signal fort → message obligatoire
         if self.signal_strength > 7.0 and not self.message_received:
