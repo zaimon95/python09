@@ -41,8 +41,7 @@ def main():
             last_maintenance="2024-05-01T12:00:00"
         )
     except ValidationError as e:
-        print("Expected validation error:")
-        print(e)
+        print(f"Expected validation error: {e}")
 
 
 if __name__ == "__main__":
