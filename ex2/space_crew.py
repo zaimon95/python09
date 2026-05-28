@@ -61,7 +61,7 @@ def main():
     print("=" * 40)
 
     mission = SpaceMission(
-        mission_id="M001",
+        mission_id="M00115",
         mission_name="Mars Mission",
         destination="Mars",
         launch_date="2025-01-01T00:00:00",
