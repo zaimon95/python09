@@ -66,13 +66,13 @@ def main():
 
     try:
         AlienContact(
-            contact_id="BAD001", # ❌ erreur
+            contact_id="BAD001",  # ❌ erreur
             timestamp="2024-05-01T10:00:00",
             location="Mars",
             contact_type="telepathic",
             signal_strength=5.0,
             duration_minutes=10,
-            witness_count=0 # ❌ erreur
+            witness_count=0  # ❌ erreur
         )
     except ValidationError as e:
         print("Expected validation error:")
